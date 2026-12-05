@@ -1,5 +1,0 @@
-discord.py[voice]
-discord-ext-voice-recv
-aiosqlite
-aiohttp
-python-dotenv
